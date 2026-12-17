@@ -19,9 +19,10 @@ Ingeniero de datos con experiencia en el stack Microsoft (SQL Server, SSIS,, SSA
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-003B57?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![SSIS](https://img.shields.io/badge/SSIS-5E5E5E?style=flat&logo=microsoft&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
-![Apache Beam](https://img.shields.io/badge/Apache_Beam-E97627?style=flat&logo=apache&logoColor=white)
+![SSAS](https://img.shields.io/badge/SSAS-5E5E5E?style=flat&logo=microsoft&logoColor=white)
+![SSRS](https://img.shields.io/badge/SSRS-5E5E5E?style=flat&logo=microsoft&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
 
 **Full-Stack Development**
 
