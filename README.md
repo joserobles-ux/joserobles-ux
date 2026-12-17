@@ -59,18 +59,6 @@ Ingeniero de datos con experiencia en el stack Microsoft (SQL Server, SSIS,, SSA
 
 ---
 
-### 📊 Actividad
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joserobles-ux&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joserobles-ux&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 *Construyendo software para PyMEs en Latinoamérica* 🇲🇽
