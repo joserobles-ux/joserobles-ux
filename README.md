@@ -55,7 +55,6 @@ Ingeniero de datos con experiencia en el stack Microsoft (SQL Server, SSIS, T-SQ
 | Proyecto | Descripción | Stack |
 |----------|-------------|-------|
 | **Ignis Suite** | Plataforma SaaS para administración de extintores — multi-tenant, 2FA, QR self-service | React · Express · PostgreSQL · Redis · BullMQ |
-| **POS México** | Sistema punto de venta offline-first para PyMEs — multi-sucursal, CFDI 4.0 | React · NestJS · Electron · SQLite · .NET 8 |
 | **PC Optimizer Pro** | Utilidad de mantenimiento Windows compilada a .exe | PowerShell · WPF |
 
 ---
