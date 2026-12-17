@@ -4,10 +4,9 @@
 
 **Data Engineer · SaaS Builder · Solo Founder**
 
-Ingeniero de datos con experiencia en el stack Microsoft (SQL Server, SSIS, T-SQL), migrando cargas de trabajo a GCP con Dataflow (Apache Beam) y BigQuery. En paralelo, construyo productos SaaS para PyMEs en Latinoamérica.
+Ingeniero de datos con experiencia en el stack Microsoft (SQL Server, SSIS,, SSAS, SSRS y T-SQL), migrando cargas de trabajo a GCP BigQuery. En paralelo, construyo productos SaaS para PyMEs en Latinoamérica.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:TU-EMAIL)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jose.robles8805@gmail.com)
 
 </div>
 
